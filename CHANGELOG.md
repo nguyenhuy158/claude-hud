@@ -4,6 +4,16 @@ All notable changes to Claude HUD will be documented in this file.
 
 ## [Unreleased]
 
+## [0.23.2] - 2027-01-02
+
+### Fixed
+- Token counts from 999,500 to 999,999 now show as `1.0M` instead of `1000k`, and sizes just under the next unit show as `1.0 GB` instead of `1024 MB` (and `1.0 MB` instead of `1024 KB`). Thanks to @dylanpulver (#939).
+
+## [0.23.1] - 2026-12-30
+
+### Fixed
+- With `gitStatus.showFileStats` on, new files and renames added with `git add -N` are now counted and listed. Before, the branch showed `*` for them, but the file counts and the changed-files line left them out.
+
 ## [0.23.0] - 2026-12-17
 
 ### Added
